@@ -135,8 +135,25 @@
 <footer class="footer-note">SS-OcGame · A private little universe</footer>
 </div><div class="toast" id="toast" role="status"></div>
 <script>
-const screens=['home','ocs','alex','games','interaction'];function show(id){screens.forEach(s=>document.getElementById(s).classList.toggle('active',s===id));window.scrollTo({top:0,behavior:'smooth'})}
-document.getElementById('playBtn').onclick=()=>show('ocs');document.getElementById('alexBtn').onclick=()=>show('alex');document.getElementById('gamesBtn').onclick=()=>show('games');document.getElementById('interactionBtn').onclick=()=>show('interaction');document.querySelectorAll('[data-back]').forEach(b=>b.onclick=()=>show(b.dataset.back));
+const screenNodes=Array.from(document.querySelectorAll('.screen'));
+function show(id){
+  const target=screenNodes.find(node=>node.id===id);
+  if(!target){console.error('SS-OcGame: screen not found:',id);return false;}
+  screenNodes.forEach(node=>{const active=node===target;node.classList.toggle('active',active);node.setAttribute('aria-hidden',String(!active));});
+  window.scrollTo({top:0,behavior:window.matchMedia('(prefers-reduced-motion: reduce)').matches?'auto':'smooth'});
+  return true;
+}
+document.addEventListener('click',event=>{
+  const button=event.target.closest('button');
+  if(!button)return;
+  if(button.id==='playBtn'){event.preventDefault();show('ocs');}
+  else if(button.id==='alexBtn'){event.preventDefault();show('alex');}
+  else if(button.id==='gamesBtn'){event.preventDefault();show('games');}
+  else if(button.id==='interactionBtn'){event.preventDefault();show('interaction');}
+  else if(button.hasAttribute('data-back')){event.preventDefault();show(button.dataset.back);}
+});
+document.querySelectorAll('button').forEach(button=>{if(!button.hasAttribute('type'))button.type='button';});
+show('home');
 const lines={cheek:['...Ein roter Abdruck. Wie aufmerksam.','Du hast da etwas hinterlassen.','...Ich werde es überleben.','Das verschwindet hoffentlich von selbst.'],talk:['...Du wolltest etwas sagen.','Ich höre. Also, vermutlich.','Wenn es wichtig ist, fahre fort.','...Eine ungewöhnliche Gesprächseröffnung.'],compliment:['Das ist eine subjektive Einschätzung.','Du musst mich nicht überzeugen.','...Ich nehme es zur Kenntnis.','Ein Kompliment. Wie unerwartet.'],stare:['...','Was genau erwartest du jetzt.','Du starrst bereits seit einer Weile.','Ist das eine Art Experiment.'],wave:['...Eine Begrüßung also.','Guten Abend.','Ich habe dich bemerkt.','Das war schwer zu übersehen.'],question:['Eine Frage. Wie originell.','Das hängt von der Frage ab.','Ich werde versuchen, präzise zu antworten.','Fahre fort.'],space:['Vernünftig.','Abstand ist gelegentlich angenehm.','Danke. Das ist rücksichtsvoll.','...So ist es besser.']};
 const names={talk:'Ansprechen',cheek:'Wangenmarke',compliment:'Kompliment',stare:'Anstarren',wave:'Winken',question:'Frage stellen',space:'Abstand geben'};let selected='talk',count=0,composure=100,sound=true,stareTimer=0;
 try{const saved=JSON.parse(localStorage.getItem('ssoc-alex-v1')||'{}');count=saved.count||0;composure=Number.isFinite(saved.composure)?saved.composure:100}catch(e){}
