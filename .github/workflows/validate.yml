@@ -1,0 +1,36 @@
+name: Validate SS-OcGame
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Validate HTML structure and JavaScript syntax
+        shell: bash
+        run: |
+          python3 - <<'PY'
+          from pathlib import Path
+          import re
+          html = Path("index.html").read_text(encoding="utf-8")
+          assert "<title>SS-OcGame</title>" in html
+          assert 'id="playBtn"' in html
+          assert 'id="alexBtn"' in html
+          assert 'id="gamePortrait"' in html
+          assert 'id="lipMarkLeft"' in html and 'id="lipMarkRight"' in html
+          assert 'data-cheek="left"' in html and 'data-cheek="right"' in html
+          assert html.count("<svg") == html.count("</svg>"), "SVG tags are unbalanced"
+          scripts = re.findall(r"<script>(.*?)</script>", html, flags=re.S)
+          assert len(scripts) == 1, "Expected exactly one inline script"
+          Path("/tmp/ssocgame-inline.js").write_text(scripts[0], encoding="utf-8")
+          print("HTML structure and required game elements: OK")
+          PY
+          node --check /tmp/ssocgame-inline.js
+          echo "JavaScript syntax: OK"
