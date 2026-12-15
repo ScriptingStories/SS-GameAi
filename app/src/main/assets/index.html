@@ -35,50 +35,57 @@
 </main>
 <main id="alex" class="screen">
 <button class="back" data-back="ocs">← CHARAKTERE</button><div class="profile-layout">
-<div class="portrait-wrap"><svg class="portrait" viewBox="0 0 520 620" role="img" aria-label="Stilisiertes Porträt von Ethyalexia mit langem silberweißem Haar und roten Augen">
-<defs><linearGradient id="hair" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".28" stop-color="#f0eef3"/><stop offset=".55" stop-color="#c6c5d0"/><stop offset=".82" stop-color="#9696a5"/><stop offset="1" stop-color="#686a7a"/></linearGradient><linearGradient id="skin" x2="0" y2="1"><stop stop-color="#f0e9eb"/><stop offset="1" stop-color="#c8b9c0"/></linearGradient><linearGradient id="coat" x2="1"><stop stop-color="#08090e"/><stop offset=".5" stop-color="#29232d"/><stop offset="1" stop-color="#08090e"/></linearGradient></defs>
-<ellipse cx="260" cy="590" rx="190" ry="25" fill="#08070b" opacity=".55"/>
-<path d="M92 620Q90 420 150 340L195 300H325L370 340Q435 420 428 620Z" fill="url(#coat)"/>
-<path d="M208 300L260 360L312 300L338 620H182Z" fill="#111018"/><path d="M232 330L260 375L288 330L276 620H244Z" fill="#d2cbd1"/><path d="M246 365L260 385L274 365L270 420L260 435L250 420Z" fill="#17131d"/>
-<path d="M143 130Q125 28 260 30Q398 25 380 155L398 438Q370 518 340 530L334 240L185 240L178 530Q130 510 112 430Z" fill="url(#hair)"/>
-<path d="M184 126Q190 78 260 70Q330 78 336 126L329 235Q322 300 260 342Q198 300 191 235Z" fill="url(#skin)"/>
-<path d="M178 144Q205 104 260 108Q319 104 345 144L337 176Q314 153 300 150Q280 165 260 157Q237 166 220 151Q200 154 185 178Z" fill="url(#hair)"/>
-<path d="M194 198Q218 183 240 197M280 197Q304 183 326 198" fill="none" stroke="#51434b" stroke-width="8" stroke-linecap="round"/>
-<path d="M198 216Q220 204 242 217Q221 235 198 216M278 217Q300 204 322 216Q299 235 278 217" fill="#5b1727"/>
-<ellipse cx="220" cy="217" rx="8" ry="10" fill="#b52d42"/><ellipse cx="300" cy="217" rx="8" ry="10" fill="#b52d42"/><circle cx="223" cy="213" r="3" fill="#fff"/><circle cx="303" cy="213" r="3" fill="#fff"/>
-<path d="M260 219L251 263L265 266" fill="none" stroke="#a9939c" stroke-width="3" stroke-linecap="round"/><path d="M240 287Q260 293 280 286" fill="none" stroke="#795d68" stroke-width="3" stroke-linecap="round"/>
-<path d="M180 132Q147 95 150 26Q105 75 113 210L122 420Q145 485 174 505L183 285Q164 210 180 132Z" fill="url(#hair)"/>
-<path d="M340 132Q373 95 370 26Q415 75 407 210L398 420Q375 485 346 505L337 285Q356 210 340 132Z" fill="url(#hair)"/>
-<path d="M205 102Q216 45 255 20Q220 99 223 160L201 233L183 187Z" fill="#f5f2f4"/><path d="M260 20Q300 38 322 106L337 184L316 224Q310 112 260 20Z" fill="#b8b7c3"/>
-<path d="M184 300Q165 385 185 510M336 300Q355 385 335 510" fill="none" stroke="#f4f1f4" stroke-width="5" opacity=".55"/>
-<path d="M198 315L260 390L322 315" fill="none" stroke="#55505b" stroke-width="3"/>
-<g class="alex-portrait-detail" pointer-events="none">
-<!-- individual long silver hair strands and layered locks -->
+<div class="portrait-wrap"><svg class="portrait" viewBox="0 0 520 620" role="img" aria-label="Ethyalexia mit langem silberweißem Haar, blasser Haut und roten Augen">
+<defs>
+ <radialGradient id="bgA"><stop stop-color="#57313e"/><stop offset="1" stop-color="#171018"/></radialGradient>
+ <linearGradient id="skinA" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f2e9ed"/><stop offset=".48" stop-color="#d8cbd2"/><stop offset="1" stop-color="#9f8995"/></linearGradient>
+ <linearGradient id="hairA" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#747686"/><stop offset=".18" stop-color="#e7e5ed"/><stop offset=".42" stop-color="#fff"/><stop offset=".7" stop-color="#c5c4d0"/><stop offset="1" stop-color="#777987"/></linearGradient>
+ <linearGradient id="coatA" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#08080d"/><stop offset=".5" stop-color="#25202a"/><stop offset="1" stop-color="#09090e"/></linearGradient>
+ <linearGradient id="eyeA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e85a72"/><stop offset="1" stop-color="#6e1028"/></linearGradient>
+ <filter id="softA"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="520" height="620" fill="url(#bgA)"/>
+<ellipse cx="260" cy="320" rx="190" ry="260" fill="#a16b7c" opacity=".12" filter="url(#softA)"/>
+<path d="M66 620Q78 465 134 390Q177 347 218 344H302Q350 348 389 390Q444 466 454 620Z" fill="url(#coatA)"/>
+<path d="M204 344L260 411L316 344L340 620H180Z" fill="#d8d1d8"/>
+<path d="M220 356L260 412L300 356L284 620H236Z" fill="#17141d"/>
+<path d="M239 389L260 421L281 389L273 462L260 481L247 462Z" fill="#08090e" stroke="#79717f" stroke-width="2"/>
+<path d="M150 140Q126 28 260 22Q395 28 370 142L414 620H105Z" fill="url(#hairA)"/>
+<path d="M174 139Q184 69 260 68Q337 68 346 139L335 266Q327 330 260 365Q193 330 185 266Z" fill="url(#skinA)"/>
+<path d="M175 158Q192 91 260 93Q329 91 347 158Q324 136 302 143Q282 158 260 149Q237 159 216 143Q194 138 175 158Z" fill="#e8e7ed"/>
+<path d="M194 204Q218 188 244 201Q222 216 194 204Z" fill="#2a2029"/>
+<path d="M276 201Q302 188 326 204Q298 216 276 201Z" fill="#2a2029"/>
+<path d="M196 211Q219 198 242 211Q220 229 196 211Z" fill="url(#eyeA)"/>
+<path d="M278 211Q301 198 324 211Q300 229 278 211Z" fill="url(#eyeA)"/>
+<ellipse cx="220" cy="213" rx="5.4" ry="8" fill="#3c0c1a"/><ellipse cx="300" cy="213" rx="5.4" ry="8" fill="#3c0c1a"/>
+<circle cx="222" cy="210" r="2.6" fill="#fff"/><circle cx="302" cy="210" r="2.6" fill="#fff"/>
+<path d="M190 198Q218 181 246 196M274 196Q302 181 330 198" fill="none" stroke="#241c25" stroke-width="8" stroke-linecap="round"/>
+<path d="M190 190Q219 177 244 190M276 190Q301 177 330 190" fill="none" stroke="#0e0d13" stroke-width="2"/>
+<path d="M260 216Q252 252 249 266Q258 271 269 267" fill="none" stroke="#a78e9b" stroke-width="3" stroke-linecap="round"/>
+<path d="M239 296Q260 302 281 296" fill="none" stroke="#765765" stroke-width="3" stroke-linecap="round"/>
+<path d="M244 304Q260 311 276 304" fill="none" stroke="#c49daa" stroke-width="1.5" opacity=".7"/>
+<path d="M188 245Q195 294 220 319M332 245Q325 294 300 319" fill="none" stroke="#a88e9c" stroke-width="2" opacity=".42"/>
+<path d="M148 110Q111 42 116 5Q79 67 83 178L91 470Q98 547 154 591L171 373Q143 255 148 110Z" fill="url(#hairA)"/>
+<path d="M372 110Q409 42 404 5Q441 67 437 178L429 470Q422 547 366 591L349 373Q377 255 372 110Z" fill="url(#hairA)"/>
+<path d="M184 126Q178 47 248 8Q221 86 222 175Q201 219 187 251Q173 189 184 126Z" fill="#f7f6fa"/>
+<path d="M260 5Q323 45 337 145L328 220Q312 119 260 5Z" fill="#c4c3cf"/>
+<path d="M216 30Q196 94 204 176M238 14Q221 83 231 151M285 18Q316 77 315 151" fill="none" stroke="#fff" stroke-width="3" opacity=".68"/>
 <g fill="none" stroke-linecap="round">
-<path d="M145 58Q119 155 139 269Q145 367 158 468Q164 500 181 522" stroke="#f8f6fa" stroke-width="5" opacity=".8"/>
-<path d="M157 39Q139 132 158 226Q165 326 171 430Q174 472 191 511" stroke="#9b9ba9" stroke-width="3" opacity=".8"/>
-<path d="M171 50Q155 128 177 220Q183 318 190 400Q194 455 207 493" stroke="#fff" stroke-width="2.4" opacity=".75"/>
-<path d="M132 150Q119 260 139 371Q145 433 162 481" stroke="#d9d7e1" stroke-width="2" opacity=".9"/>
-<path d="M375 58Q401 155 381 269Q375 367 362 468Q356 500 339 522" stroke="#f8f6fa" stroke-width="5" opacity=".8"/>
-<path d="M363 39Q381 132 362 226Q355 326 349 430Q346 472 329 511" stroke="#9293a2" stroke-width="3" opacity=".8"/>
-<path d="M349 50Q365 128 343 220Q337 318 330 400Q326 455 313 493" stroke="#fff" stroke-width="2.4" opacity=".75"/>
-<path d="M388 150Q401 260 381 371Q375 433 358 481" stroke="#d9d7e1" stroke-width="2" opacity=".9"/>
-<path d="M199 90Q218 31 259 17Q239 66 232 115" stroke="#fff" stroke-width="4" opacity=".75"/>
-<path d="M260 18Q303 43 323 105" stroke="#858696" stroke-width="3" opacity=".75"/>
-<path d="M183 170Q196 116 224 91Q207 153 210 198" stroke="#fff" stroke-width="3" opacity=".7"/>
-<path d="M337 170Q324 116 296 91Q313 153 310 198" stroke="#a3a2b1" stroke-width="3" opacity=".8"/>
-</g></svg>
-<!-- sharper facial planes, understated vampire elegance -->
-<path d="M194 239Q201 274 219 292" fill="none" stroke="#b6a4ad" stroke-width="2" opacity=".42"/>
-<path d="M326 239Q319 274 301 292" fill="none" stroke="#b6a4ad" stroke-width="2" opacity=".42"/>
-<path d="M244 274Q260 281 276 274" fill="none" stroke="#c1aeb7" stroke-width="1.5" opacity=".6"/>
-<path d="M250 301Q260 305 270 301" fill="none" stroke="#8d6876" stroke-width="1.5" opacity=".55"/>
-<path d="M204 216Q220 207 237 216M283 216Q300 207 316 216" fill="none" stroke="#30232d" stroke-width="2" opacity=".85"/>
-<circle cx="220" cy="217" r="2.2" fill="#f8dce2"/><circle cx="300" cy="217" r="2.2" fill="#f8dce2"/>
-<!-- soft silver reflections on the long front locks -->
-<path d="M178 206Q166 302 177 399Q180 449 194 480" fill="none" stroke="#fff" stroke-width="2" opacity=".52"/>
-<path d="M342 206Q354 302 343 399Q340 449 326 480" fill="none" stroke="#fff" stroke-width="2" opacity=".52"/>
-</g></div>
+ <path d="M111 72Q101 211 116 350Q119 493 155 576" stroke="#fff" stroke-width="4" opacity=".78"/>
+ <path d="M130 42Q120 191 138 335Q141 484 170 568" stroke="#999aa9" stroke-width="3" opacity=".75"/>
+ <path d="M153 35Q143 173 159 302Q164 450 188 546" stroke="#fff" stroke-width="2.5" opacity=".8"/>
+ <path d="M409 72Q419 211 404 350Q401 493 365 576" stroke="#fff" stroke-width="4" opacity=".78"/>
+ <path d="M390 42Q400 191 382 335Q379 484 350 568" stroke="#999aa9" stroke-width="3" opacity=".75"/>
+ <path d="M367 35Q377 173 361 302Q356 450 332 546" stroke="#fff" stroke-width="2.5" opacity=".8"/>
+ <path d="M181 100Q162 236 181 380Q188 487 207 550M339 100Q358 236 339 380Q332 487 313 550" stroke="#e9e7ef" stroke-width="2" opacity=".7"/>
+</g>
+<path d="M185 347L260 421L335 347" fill="none" stroke="#77717f" stroke-width="2" opacity=".7"/>
+<path d="M204 368L260 437L316 368" fill="none" stroke="#e7e1e9" stroke-width="2" opacity=".45"/>
+<g id="lipMarkLeft" class="lip-mark"><ellipse cx="218" cy="260" rx="13" ry="8" fill="#9e233d"/></g>
+<g id="lipMarkRight" class="lip-mark"><ellipse cx="302" cy="260" rx="13" ry="8" fill="#9e233d"/></g>
+<ellipse class="cheek-hit" data-cheek="left" cx="218" cy="260" rx="28" ry="25" tabindex="0" role="button" aria-label="Linke Wange antippen"/>
+<ellipse class="cheek-hit" data-cheek="right" cx="302" cy="260" rx="28" ry="25" tabindex="0" role="button" aria-label="Rechte Wange antippen"/>
+</svg></div>
 <div class="profile-copy"><p class="eyebrow">Character dossier · 001</p><h2>Ethyalexia<br><span style="color:var(--gold2)">Eztliquies</span></h2><p>44 Jahre · 1,90 m · Vampir</p><p>Sehr langes silberweißes Haar, blasse Haut, rote Augen und ein eleganter schwarzer Kleidungsstil. Ruhig, kontrolliert und schwer aus der Fassung zu bringen.</p><div class="tagrow"><span class="tag">STOISCH</span><span class="tag">BEOBACHTEND</span><span class="tag">VAMPIR</span></div><button class="btn primary" id="gamesBtn">Spiele ansehen</button></div>
 </div>
 </main>
@@ -90,41 +97,56 @@
 <button class="back" data-back="games">← SPIELE</button><div class="section-head"><div><p class="eyebrow">Spiel 01 · Ethyalexia</p><h2>Charakterreaktionen</h2></div><span class="muted" id="rank">Eisige Fassade</span></div>
 <div class="game-shell">
 <div class="game-portrait"><div class="portrait-tools"><button class="icon-btn" id="resetBtn" aria-label="Fortschritt zurücksetzen">↺</button><button class="icon-btn" id="soundBtn" aria-label="Ton umschalten">♪</button></div>
-<svg class="portrait" id="gamePortrait" viewBox="0 0 520 620" role="img" aria-label="Ethyalexia, silberweißes Haar, rote Augen, schwarze Kleidung">
-<defs><linearGradient id="ghair" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".28" stop-color="#f0eef3"/><stop offset=".55" stop-color="#c6c5d0"/><stop offset=".82" stop-color="#9696a5"/><stop offset="1" stop-color="#686a7a"/></linearGradient><linearGradient id="gskin" x2="0" y2="1"><stop stop-color="#f0e9eb"/><stop offset="1" stop-color="#c8b9c0"/></linearGradient><linearGradient id="gcoat" x2="1"><stop stop-color="#08090e"/><stop offset=".5" stop-color="#29232d"/><stop offset="1" stop-color="#08090e"/></linearGradient></defs>
-<ellipse cx="260" cy="590" rx="190" ry="25" fill="#08070b" opacity=".55"/><path d="M92 620Q90 420 150 340L195 300H325L370 340Q435 420 428 620Z" fill="url(#gcoat)"/><path d="M208 300L260 360L312 300L338 620H182Z" fill="#111018"/><path d="M232 330L260 375L288 330L276 620H244Z" fill="#d2cbd1"/><path d="M246 365L260 385L274 365L270 420L260 435L250 420Z" fill="#17131d"/><path d="M143 130Q125 28 260 30Q398 25 380 155L398 438Q370 518 340 530L334 240L185 240L178 530Q130 510 112 430Z" fill="url(#ghair)"/><path d="M184 126Q190 78 260 70Q330 78 336 126L329 235Q322 300 260 342Q198 300 191 235Z" fill="url(#gskin)"/><path d="M178 144Q205 104 260 108Q319 104 345 144L337 176Q314 153 300 150Q280 165 260 157Q237 166 220 151Q200 154 185 178Z" fill="url(#ghair)"/><path d="M194 198Q218 183 240 197M280 197Q304 183 326 198" fill="none" stroke="#51434b" stroke-width="8" stroke-linecap="round"/><path d="M198 216Q220 204 242 217Q221 235 198 216M278 217Q300 204 322 216Q299 235 278 217" fill="#5b1727"/><ellipse cx="220" cy="217" rx="8" ry="10" fill="#b52d42"/><ellipse cx="300" cy="217" rx="8" ry="10" fill="#b52d42"/><circle cx="223" cy="213" r="3" fill="#fff"/><circle cx="303" cy="213" r="3" fill="#fff"/><path d="M260 219L251 263L265 266" fill="none" stroke="#a9939c" stroke-width="3" stroke-linecap="round"/><path d="M240 287Q260 293 280 286" fill="none" stroke="#795d68" stroke-width="3" stroke-linecap="round"/>
-
-<path d="M180 132Q147 95 150 26Q105 75 113 210L122 420Q145 485 174 505L183 285Q164 210 180 132Z" fill="url(#ghair)"/><path d="M340 132Q373 95 370 26Q415 75 407 210L398 420Q375 485 346 505L337 285Q356 210 340 132Z" fill="url(#ghair)"/><path d="M205 102Q216 45 255 20Q220 99 223 160L201 233L183 187Z" fill="#f5f2f4"/><path d="M260 20Q300 38 322 106L337 184L316 224Q310 112 260 20Z" fill="#b8b7c3"/><path d="M184 300Q165 385 185 510M336 300Q355 385 335 510" fill="none" stroke="#f4f1f4" stroke-width="5" opacity=".55"/><path d="M198 315L260 390L322 315" fill="none" stroke="#55505b" stroke-width="3"/>
-<g class="alex-portrait-detail" pointer-events="none">
-<!-- individual long silver hair strands and layered locks -->
+<svg class="portrait" viewBox="0 0 520 620" role="img" aria-label="Ethyalexia mit langem silberweißem Haar, blasser Haut und roten Augen">
+<defs>
+ <radialGradient id="bgA"><stop stop-color="#57313e"/><stop offset="1" stop-color="#171018"/></radialGradient>
+ <linearGradient id="skinA" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#f2e9ed"/><stop offset=".48" stop-color="#d8cbd2"/><stop offset="1" stop-color="#9f8995"/></linearGradient>
+ <linearGradient id="hairA" x1="0" y1="0" x2="1" y2=".25"><stop stop-color="#747686"/><stop offset=".18" stop-color="#e7e5ed"/><stop offset=".42" stop-color="#fff"/><stop offset=".7" stop-color="#c5c4d0"/><stop offset="1" stop-color="#777987"/></linearGradient>
+ <linearGradient id="coatA" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#08080d"/><stop offset=".5" stop-color="#25202a"/><stop offset="1" stop-color="#09090e"/></linearGradient>
+ <linearGradient id="eyeA" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e85a72"/><stop offset="1" stop-color="#6e1028"/></linearGradient>
+ <filter id="softA"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="520" height="620" fill="url(#bgA)"/>
+<ellipse cx="260" cy="320" rx="190" ry="260" fill="#a16b7c" opacity=".12" filter="url(#softA)"/>
+<path d="M66 620Q78 465 134 390Q177 347 218 344H302Q350 348 389 390Q444 466 454 620Z" fill="url(#coatA)"/>
+<path d="M204 344L260 411L316 344L340 620H180Z" fill="#d8d1d8"/>
+<path d="M220 356L260 412L300 356L284 620H236Z" fill="#17141d"/>
+<path d="M239 389L260 421L281 389L273 462L260 481L247 462Z" fill="#08090e" stroke="#79717f" stroke-width="2"/>
+<path d="M150 140Q126 28 260 22Q395 28 370 142L414 620H105Z" fill="url(#hairA)"/>
+<path d="M174 139Q184 69 260 68Q337 68 346 139L335 266Q327 330 260 365Q193 330 185 266Z" fill="url(#skinA)"/>
+<path d="M175 158Q192 91 260 93Q329 91 347 158Q324 136 302 143Q282 158 260 149Q237 159 216 143Q194 138 175 158Z" fill="#e8e7ed"/>
+<path d="M194 204Q218 188 244 201Q222 216 194 204Z" fill="#2a2029"/>
+<path d="M276 201Q302 188 326 204Q298 216 276 201Z" fill="#2a2029"/>
+<path d="M196 211Q219 198 242 211Q220 229 196 211Z" fill="url(#eyeA)"/>
+<path d="M278 211Q301 198 324 211Q300 229 278 211Z" fill="url(#eyeA)"/>
+<ellipse cx="220" cy="213" rx="5.4" ry="8" fill="#3c0c1a"/><ellipse cx="300" cy="213" rx="5.4" ry="8" fill="#3c0c1a"/>
+<circle cx="222" cy="210" r="2.6" fill="#fff"/><circle cx="302" cy="210" r="2.6" fill="#fff"/>
+<path d="M190 198Q218 181 246 196M274 196Q302 181 330 198" fill="none" stroke="#241c25" stroke-width="8" stroke-linecap="round"/>
+<path d="M190 190Q219 177 244 190M276 190Q301 177 330 190" fill="none" stroke="#0e0d13" stroke-width="2"/>
+<path d="M260 216Q252 252 249 266Q258 271 269 267" fill="none" stroke="#a78e9b" stroke-width="3" stroke-linecap="round"/>
+<path d="M239 296Q260 302 281 296" fill="none" stroke="#765765" stroke-width="3" stroke-linecap="round"/>
+<path d="M244 304Q260 311 276 304" fill="none" stroke="#c49daa" stroke-width="1.5" opacity=".7"/>
+<path d="M188 245Q195 294 220 319M332 245Q325 294 300 319" fill="none" stroke="#a88e9c" stroke-width="2" opacity=".42"/>
+<path d="M148 110Q111 42 116 5Q79 67 83 178L91 470Q98 547 154 591L171 373Q143 255 148 110Z" fill="url(#hairA)"/>
+<path d="M372 110Q409 42 404 5Q441 67 437 178L429 470Q422 547 366 591L349 373Q377 255 372 110Z" fill="url(#hairA)"/>
+<path d="M184 126Q178 47 248 8Q221 86 222 175Q201 219 187 251Q173 189 184 126Z" fill="#f7f6fa"/>
+<path d="M260 5Q323 45 337 145L328 220Q312 119 260 5Z" fill="#c4c3cf"/>
+<path d="M216 30Q196 94 204 176M238 14Q221 83 231 151M285 18Q316 77 315 151" fill="none" stroke="#fff" stroke-width="3" opacity=".68"/>
 <g fill="none" stroke-linecap="round">
-<path d="M145 58Q119 155 139 269Q145 367 158 468Q164 500 181 522" stroke="#f8f6fa" stroke-width="5" opacity=".8"/>
-<path d="M157 39Q139 132 158 226Q165 326 171 430Q174 472 191 511" stroke="#9b9ba9" stroke-width="3" opacity=".8"/>
-<path d="M171 50Q155 128 177 220Q183 318 190 400Q194 455 207 493" stroke="#fff" stroke-width="2.4" opacity=".75"/>
-<path d="M132 150Q119 260 139 371Q145 433 162 481" stroke="#d9d7e1" stroke-width="2" opacity=".9"/>
-<path d="M375 58Q401 155 381 269Q375 367 362 468Q356 500 339 522" stroke="#f8f6fa" stroke-width="5" opacity=".8"/>
-<path d="M363 39Q381 132 362 226Q355 326 349 430Q346 472 329 511" stroke="#9293a2" stroke-width="3" opacity=".8"/>
-<path d="M349 50Q365 128 343 220Q337 318 330 400Q326 455 313 493" stroke="#fff" stroke-width="2.4" opacity=".75"/>
-<path d="M388 150Q401 260 381 371Q375 433 358 481" stroke="#d9d7e1" stroke-width="2" opacity=".9"/>
-<path d="M199 90Q218 31 259 17Q239 66 232 115" stroke="#fff" stroke-width="4" opacity=".75"/>
-<path d="M260 18Q303 43 323 105" stroke="#858696" stroke-width="3" opacity=".75"/>
-<path d="M183 170Q196 116 224 91Q207 153 210 198" stroke="#fff" stroke-width="3" opacity=".7"/>
-<path d="M337 170Q324 116 296 91Q313 153 310 198" stroke="#a3a2b1" stroke-width="3" opacity=".8"/>
+ <path d="M111 72Q101 211 116 350Q119 493 155 576" stroke="#fff" stroke-width="4" opacity=".78"/>
+ <path d="M130 42Q120 191 138 335Q141 484 170 568" stroke="#999aa9" stroke-width="3" opacity=".75"/>
+ <path d="M153 35Q143 173 159 302Q164 450 188 546" stroke="#fff" stroke-width="2.5" opacity=".8"/>
+ <path d="M409 72Q419 211 404 350Q401 493 365 576" stroke="#fff" stroke-width="4" opacity=".78"/>
+ <path d="M390 42Q400 191 382 335Q379 484 350 568" stroke="#999aa9" stroke-width="3" opacity=".75"/>
+ <path d="M367 35Q377 173 361 302Q356 450 332 546" stroke="#fff" stroke-width="2.5" opacity=".8"/>
+ <path d="M181 100Q162 236 181 380Q188 487 207 550M339 100Q358 236 339 380Q332 487 313 550" stroke="#e9e7ef" stroke-width="2" opacity=".7"/>
 </g>
-<!-- sharper facial planes, understated vampire elegance -->
-<path d="M194 239Q201 274 219 292" fill="none" stroke="#b6a4ad" stroke-width="2" opacity=".42"/>
-<path d="M326 239Q319 274 301 292" fill="none" stroke="#b6a4ad" stroke-width="2" opacity=".42"/>
-<path d="M244 274Q260 281 276 274" fill="none" stroke="#c1aeb7" stroke-width="1.5" opacity=".6"/>
-<path d="M250 301Q260 305 270 301" fill="none" stroke="#8d6876" stroke-width="1.5" opacity=".55"/>
-<path d="M204 216Q220 207 237 216M283 216Q300 207 316 216" fill="none" stroke="#30232d" stroke-width="2" opacity=".85"/>
-<circle cx="220" cy="217" r="2.2" fill="#f8dce2"/><circle cx="300" cy="217" r="2.2" fill="#f8dce2"/>
-<!-- soft silver reflections on the long front locks -->
-<path d="M178 206Q166 302 177 399Q180 449 194 480" fill="none" stroke="#fff" stroke-width="2" opacity=".52"/>
-<path d="M342 206Q354 302 343 399Q340 449 326 480" fill="none" stroke="#fff" stroke-width="2" opacity=".52"/>
-</g><g id="lipMarkLeft" class="lip-mark"><path d="M205 253Q211 246 218 252Q225 246 232 253Q226 259 218 260Q210 259 205 253Z" fill="#a52d45"/><path d="M208 252Q213 250 218 253Q223 250 229 252" fill="none" stroke="#e78b99" stroke-width="1.5" stroke-linecap="round"/></g>
-<g id="lipMarkRight" class="lip-mark"><path d="M288 253Q295 246 302 252Q309 246 316 253Q310 259 302 260Q294 259 288 253Z" fill="#a52d45"/><path d="M291 252Q296 250 302 253Q307 250 313 252" fill="none" stroke="#e78b99" stroke-width="1.5" stroke-linecap="round"/></g>
-<ellipse class="cheek-hit" data-cheek="left" cx="218" cy="254" rx="29" ry="27" tabindex="0" role="button" aria-label="Linke Wange antippen"/>
-<ellipse class="cheek-hit" data-cheek="right" cx="302" cy="254" rx="29" ry="27" tabindex="0" role="button" aria-label="Rechte Wange antippen"/>
+<path d="M185 347L260 421L335 347" fill="none" stroke="#77717f" stroke-width="2" opacity=".7"/>
+<path d="M204 368L260 437L316 368" fill="none" stroke="#e7e1e9" stroke-width="2" opacity=".45"/>
+<g id="lipMarkLeft" class="lip-mark"><ellipse cx="218" cy="260" rx="13" ry="8" fill="#9e233d"/></g>
+<g id="lipMarkRight" class="lip-mark"><ellipse cx="302" cy="260" rx="13" ry="8" fill="#9e233d"/></g>
+<ellipse class="cheek-hit" data-cheek="left" cx="218" cy="260" rx="28" ry="25" tabindex="0" role="button" aria-label="Linke Wange antippen"/>
+<ellipse class="cheek-hit" data-cheek="right" cx="302" cy="260" rx="28" ry="25" tabindex="0" role="button" aria-label="Rechte Wange antippen"/>
 </svg><div class="portrait-hint">TIPP AUF EINE WANGE</div></div>
 <div class="game-panel"><div class="dialogue" aria-live="polite"><span class="speaker">Ethyalexia</span><span id="dialogue">...Du wolltest etwas sagen.</span></div>
 <div class="stats"><div class="stat"><b id="actionsCount">0</b><span>Interaktionen</span></div><div class="stat"><b id="composure">100%</b><span>Fassung</span></div></div><div class="muted" style="font:10px system-ui;letter-spacing:.12em;text-transform:uppercase">Geduld des Vampirs</div><div class="meter"><i id="meterFill"></i></div><div class="actions" style="margin-top:18px">
